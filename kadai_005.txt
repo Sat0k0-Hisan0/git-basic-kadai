@@ -1,4 +1,3 @@
-下記が課題の内容です。
 
 hisanosatoko@kunotomkonpyuta ~ % cd Desktop
 hisanosatoko@kunotomkonpyuta Desktop % mkdir git_challenge

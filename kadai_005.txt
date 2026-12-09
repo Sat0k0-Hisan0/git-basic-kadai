@@ -1,0 +1,36 @@
+hisanosatoko@kunotomkonpyuta ~ % cd Desktop
+hisanosatoko@kunotomkonpyuta Desktop % mkdir git_challenge
+hisanosatoko@kunotomkonpyuta Desktop % cd git_challenge
+hisanosatoko@kunotomkonpyuta git_challenge % git add hello_world.txt
+hisanosatoko@kunotomkonpyuta git_challenge % git commit -m "hello_worl.txtを追加"
+[main b682834] hello_worl.txtを追加
+ 2 files changed, 1 deletion(-)
+ create mode 100644 git_challenge/.DS_Store
+hisanosatoko@kunotomkonpyuta git_challenge % git add hellow_world.txt
+fatal: pathspec 'hellow_world.txt' did not match any files
+hisanosatoko@kunotomkonpyuta git_challenge % git add hello_world.txt
+hisanosatoko@kunotomkonpyuta git_challenge % git commit -m "hello_world.txtの文言を追加"
+[main 0e6625c] hello_world.txtの文言を追加
+ 1 file changed, 1 insertion(+)
+hisanosatoko@kunotomkonpyuta git_challenge % git log
+commit 0e6625c5ba6c98efdc8648ac50f4c4a628062654 (HEAD -> main)
+Author: Sat0k0_Hisan0 <sat0k0.hisan0@gmail.com>
+Date:   Wed Dec 9 13:54:19 2026 +0900
+
+    hello_world.txtの文言を追加
+
+commit b682834d73bef7ac058c295e5af283ef2d0c1a9d
+Author: Sat0k0_Hisan0 <sat0k0.hisan0@gmail.com>
+Date:   Wed Dec 9 13:52:24 2026 +0900
+
+    hello_worl.txtを追加
+
+hisanosatoko@kunotomkonpyuta git_challenge % cd ~/Desktop
+hisanosatoko@kunotomkonpyuta Desktop % mkdir kadai_005
+hisanosatoko@kunotomkonpyuta Desktop % cd kadai_005
+hisanosatoko@kunotomkonpyuta kadai_005 % git add kadai_005.txt
+hisanosatoko@kunotomkonpyuta kadai_005 % git commit -m "kadai_005.txtを追加"
+[main db01197] kadai_005.txtを追加
+ 1 file changed, 1 insertion(+)
+ create mode 100644 kadai_005/kadai_005.txt
+hisanosatoko@kunotomkonpyuta kadai_005 % 

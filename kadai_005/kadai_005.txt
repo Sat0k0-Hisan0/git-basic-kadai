@@ -1,0 +1,27 @@
+hisanosatoko@kunotomkonpyuta ~ % cd ~/Desktop
+hisanosatoko@kunotomkonpyuta Desktop % mkdir git_challenge
+hisanosatoko@kunotomkonpyuta Desktop % cd git_challenge
+hisanosatoko@kunotomkonpyuta git_challenge % git init
+Initialized empty Git repository in /Users/hisanosatoko/Desktop/git_challenge/.git/
+hisanosatoko@kunotomkonpyuta git_challenge % git remote add git-basic-kadai https://github.com/Sat0k0-Hisan0/git-basic-kadai.git   
+
+hisanosatoko@kunotomkonpyuta git_challenge % git remote -v
+git-basic-kadai	https://github.com/Sat0k0-Hisan0/git-basic-kadai.git (fetch)
+git-basic-kadai	https://github.com/Sat0k0-Hisan0/git-basic-kadai.git (push)
+hisanosatoko@kunotomkonpyuta git_challenge % echo Hello,world! >> hello_world.txt
+hisanosatoko@kunotomkonpyuta git_challenge % git add hello_world.txt
+hisanosatoko@kunotomkonpyuta git_challenge % git commit -m "hello,world！を追加"
+[main (root-commit) 2bec84c] hello,world！を追加
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+hisanosatoko@kunotomkonpyuta git_challenge % echo こんにちは、世界！ >> hello_world.txt
+hisanosatoko@kunotomkonpyuta git_challenge % git add hello_world.txt
+hisanosatoko@kunotomkonpyuta git_challenge % git commit -m "こんにちは、世界！を追加"
+[main b3e1e3f] こんにちは、世界！を追加
+ 1 file changed, 1 insertion(+)
+hisanosatoko@kunotomkonpyuta git_challenge % git log --oneline
+b3e1e3f (HEAD -> main) こんにちは、世界！を追加
+2bec84c hello,world！を追加
+hisanosatoko@kunotomkonpyuta git_challenge % mkdir kadai_005
+hisanosatoko@kunotomkonpyuta git_challenge % cd kadai_005
+hisanosatoko@kunotomkonpyuta kadai_005 % touch kadai_005.txt
